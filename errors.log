@@ -1,0 +1,8 @@
+2026-11-30 13:09:47,731 | ERROR    | collect_error | Обработка заказа id=1 | KeyError: 'category'
+2026-11-30 13:09:47,731 | ERROR    | collect_error | Обработка заказа id=1 | KeyError: 'category'
+2026-11-30 13:09:47,735 | ERROR    | collect_error | Обработка заказа id=2 | ZeroDivisionError: division by zero
+2026-11-30 13:09:47,735 | ERROR    | collect_error | Обработка заказа id=2 | ZeroDivisionError: division by zero
+2026-11-30 13:09:47,741 | ERROR    | collect_error | Обработка заказа id=3 | KeyError: 'category'
+2026-11-30 13:09:47,741 | ERROR    | collect_error | Обработка заказа id=3 | KeyError: 'category'
+2026-11-30 13:09:47,748 | ERROR    | collect_error | Преобразование ввода: 'двадцать' | ValueError: invalid literal for int() with base 10: 'двадцать'
+2026-11-30 13:09:47,748 | ERROR    | collect_error | Преобразование ввода: 'двадцать' | ValueError: invalid literal for int() with base 10: 'двадцать'

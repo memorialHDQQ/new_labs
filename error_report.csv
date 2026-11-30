@@ -1,0 +1,5 @@
+﻿Время,Тип ошибки,Сообщение,Контекст,Краткий traceback
+2026-11-30T13:09:47.729866,KeyError,'category',Обработка заказа id=1,KeyError: 'category'
+2026-11-30T13:09:47.734747,ZeroDivisionError,division by zero,Обработка заказа id=2,ZeroDivisionError: division by zero
+2026-11-30T13:09:47.740664,KeyError,'category',Обработка заказа id=3,KeyError: 'category'
+2026-11-30T13:09:47.746988,ValueError,invalid literal for int() with base 10: 'двадцать',Преобразование ввода: 'двадцать',ValueError: invalid literal for int() with base 10: 'двадцать'
